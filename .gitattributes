@@ -1,0 +1,9 @@
+* text=auto
+*.pdf binary
+*.pptx binary
+*.docx binary
+*.blend binary
+*.fbx binary
+*.mp4 binary
+*.png binary
+*.task binary

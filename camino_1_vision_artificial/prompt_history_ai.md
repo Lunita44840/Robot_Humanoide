@@ -2,7 +2,7 @@
 
 **Práctica:** Captura de movimiento corporal con visión artificial, retargeting a Blender y preparación para ROS 2 (robot MOON)
 **Herramienta de IA:** Claude (Anthropic), en sesión con acceso a un espacio de trabajo con Python, Blender (`bpy`) y MediaPipe
-**Autora del registro:** Luna Arebalo Carlos David (C10202-4) · Segundo integrante: [nombre]
+**Autora del registro:** Luna Arebalo Carlos David (C10202-4) · Segundo integrante: Carlos Ronald Villca Calcina
 
 > **Nota de procedencia.** Los mensajes de la autora de las secciones 2 y 3 están copiados tal como se escribieron (con sus erratas). La sección 1 (21–22 nov.) y los resúmenes de respuestas de la IA son una **reconstrucción resumida**, no un volcado textual, porque la sesión fue larga y se compactó. Quien presente este archivo debe poder explicar cada decisión: ver la sección 4.
 

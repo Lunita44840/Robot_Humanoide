@@ -3,15 +3,17 @@
 Robot humanoide **MOON**. Cámara web → MediaPipe Pose → One Euro Filter → JSON por UDP (127.0.0.1:5005) → operador modal no bloqueante en Blender.
 
 ## Contenido
-| Archivo | Entregable de la guía |
+| Archivo | Descripción |
 |---|---|
 | `spec.md` | Especificación (contrato UDP, marcos de coordenadas, límites, tolerancia a fallos, pruebas) |
 | `mocap_producer.py` | Productor: captura, filtrado, tracker de persona objetivo, cabeza, cadera/rodillas |
 | `blender_consumer_modal.py` | Consumidor modal para Blender (brazos, piernas, cabeza, regreso a reposo) |
-| `../avatar_humanoide.blend` (en la raíz) | MOON con rig de 18 huesos y pesos |
-| `teleop_joint_state_payload.json` | Muestra `sensor_msgs/JointState` (8 articulaciones) — **ver pendientes** |
-| `modelo/` | Script de rigging y vistas previas |
-| `guion_video_demo.md` | Guion para grabar el video de 1–2 min |
+| `teleop_joint_state_payload.json` | Muestra `sensor_msgs/JointState` (8 articulaciones) |
+| `prompt_history_ai.md` | Registro de la conversación con la IA |
+| `pose_landmarker_full.task` | Modelo de MediaPipe necesario para ejecutar el productor |
+| `requirements.txt` | Dependencias de Python |
+
+El modelo `../avatar_humanoide.blend` está en la raíz del repositorio.
 
 ## Ejecución
 1. `pip install -r requirements.txt` (Python 3.10–3.12).
@@ -24,8 +26,4 @@ Robot humanoide **MOON**. Cámara web → MediaPipe Pose → One Euro Filter →
 - Cabeza (yaw/pitch) a partir de nariz y orejas con calibración.
 - Sin persona > 2 s → MOON vuelve suavemente a la pose de reposo.
 - Hombro con descomposición pitch/roll sin bloqueo de cardán.
-
-## Pendientes que solo puedes hacer tú (necesitan tu cámara)
-- [ ] Grabar el video demo (guion incluido).
-- [ ] Capturar una muestra real con la tecla `s` y reemplazar `teleop_joint_state_payload.json` (el actual es sintético).
-- [ ] Repositorio Git con 4–6 commits progresivos de ambos integrantes + bitácora de prompts.
+- Estabilización de piernas (One Euro propio, histéresis de visibilidad, zona muerta).

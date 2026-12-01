@@ -1,0 +1,40 @@
+{
+  "header": {
+    "stamp": {
+      "sec": 1002,
+      "nanosec": 333333333
+    },
+    "frame_id": "base_link"
+  },
+  "name": [
+    "left_shoulder_pitch",
+    "left_shoulder_roll",
+    "left_elbow_flex",
+    "right_shoulder_pitch",
+    "right_shoulder_roll",
+    "right_elbow_flex",
+    "head_yaw",
+    "head_pitch"
+  ],
+  "position": [
+    -0.0,
+    2.35619,
+    0.7854,
+    -0.0,
+    0.0,
+    0.0,
+    0.43633,
+    -0.0
+  ],
+  "velocity": [
+    0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1e-05,
+    0.0
+  ],
+  "effort": []
+}
